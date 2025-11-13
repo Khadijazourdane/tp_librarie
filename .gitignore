@@ -1,0 +1,6 @@
+# Ignorer tous les fichiers .class (Java compilé)
+*.class
+
+# Ignorer le dossier build ou bin si utilisé
+bin/
+build/
